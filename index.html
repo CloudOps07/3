@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Savoria - Fine Dining Restaurant</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="preloader" id="preloader">
+  <div class="preloader-content">
+    <div class="preloader-spinner"></div>
+    <div class="preloader-text">
+      <span>S</span><span>A</span><span>V</span><span>O</span><span>R</span><span>I</span><span>A</span>
+    </div>
+  </div>
+</div>
+
+<header class="header" id="header">
+  <div class="header-top">
+    <div class="container">
+      <div class="header-top-inner">
+        <div class="header-top-left">
+          <span><i class="icon-location"></i> 123 Gourmet Street, New York, NY 10001</span>
+          <span><i class="icon-clock"></i> Daily: 8:00 AM - 10:00 PM</span>
+        </div>
+        <div class="header-top-right">
+          <a href="tel:+11234567890"><i class="icon-phone"></i> +1 123 456 7890</a>
+          <a href="mailto:info@savoria.com"><i class="icon-mail"></i> info@savoria.com</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="header-main" id="headerMain">
+    <div class="container">
+      <div class="header-main-inner">
+        <div class="logo">
+          <a href="#home">Savoria</a>
+        </div>
+        <nav class="nav" id="nav">
+          <ul class="nav-list">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="#chef">Our Chefs</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="#reservation" class="btn-book">Book a Table</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-slider" id="heroSlider">
+    <div class="hero-slide active" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221920%22 height=%221080%22%3E%3Cdefs%3E%3ClinearGradient id=%22a%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%25%22 stop-color=%22%231a1a1a%22/%3E%3Cstop offset=%22100%25%22 stop-color=%22%230d0d0d%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill=%22url(%23a)%22 width=%221920%22 height=%221080%22/%3E%3C/svg%3E')">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-subtitle">Welcome to Savoria</span>
+        <h1 class="hero-title">An Exquisite Dining Experience</h1>
+        <p class="hero-text">Where culinary artistry meets elegance — indulge in flavors crafted with passion.</p>
+        <div class="hero-btns">
+          <a href="#menu" class="btn-primary">Explore Menu</a>
+          <a href="#reservation" class="btn-secondary">Reserve Now</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221920%22 height=%221080%22%3E%3Cdefs%3E%3ClinearGradient id=%22a%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%25%22 stop-color=%22%23222222%22/%3E%3Cstop offset=%22100%25%22 stop-color=%22%23111111%22/%3E%3C/defs%3E%3Crect fill=%22url(%23a)%22 width=%221920%22 height=%221080%22/%3E%3C/svg%3E')">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-subtitle">Taste Perfection</span>
+        <h1 class="hero-title">A Symphony of Flavors</h1>
+        <p class="hero-text">Every dish tells a story — from farm-fresh ingredients to artful presentation.</p>
+        <div class="hero-btns">
+          <a href="#menu" class="btn-primary">Explore Menu</a>
+          <a href="#reservation" class="btn-secondary">Reserve Now</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221920%22 height=%221080%22%3E%3Cdefs%3E%3ClinearGradient id=%22a%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%25%22 stop-color=%22%23333%22/%3E%3Cstop offset=%22100%25%22 stop-color=%22%23000%22/%3E%3C/defs%3E%3Crect fill=%22url(%23a)%22 width=%221920%22 height=%221080%22/%3E%3C/svg%3E')">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-subtitle">Intimate Dining</span>
+        <h1 class="hero-title">Where Moments Become Memories</h1>
+        <p class="hero-text">Celebrate life's special occasions in an atmosphere of refined sophistication.</p>
+        <div class="hero-btns">
+          <a href="#menu" class="btn-primary">Explore Menu</a>
+          <a href="#reservation" class="btn-secondary">Reserve Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-social">
+    <span class="hero-social-line"></span>
+    <a href="#" aria-label="Facebook">FB</a>
+    <a href="#" aria-label="Instagram">IG</a>
+    <a href="#" aria-label="YouTube">YT</a>
+    <span class="hero-social-line"></span>
+  </div>
+  <div class="hero-info">
+    <span class="hero-info-line"></span>
+    <span><strong>VISIT US:</strong> 123 Gourmet Street, New York</span>
+    <span class="hero-info-dot">✦</span>
+    <span><strong>OPEN:</strong> Daily 8:00 AM - 10:00 PM</span>
+    <span class="hero-info-line"></span>
+  </div>
+  <div class="hero-nav">
+    <button class="hero-nav-btn prev" aria-label="Previous slide">&#10094;</button>
+    <button class="hero-nav-btn next" aria-label="Next slide">&#10095;</button>
+  </div>
+</section>
+
+<section class="about section" id="about">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <span class="section-subtitle">Our Story</span>
+      <h2 class="section-title">Delight in Every <span class="highlight">Bite</span>, Savor Every <span class="highlight">Moment</span></h2>
+    </div>
+    <div class="about-content">
+      <div class="about-text" data-reveal>
+        <p>At Savoria, we believe that dining is more than just eating — it's an experience that engages all the senses. Our passion for culinary excellence drives us to create dishes that not only satisfy your palate but also tell a story of tradition, innovation, and love for food.</p>
+        <p>With locally sourced ingredients and a commitment to sustainability, every plate that leaves our kitchen is a testament to our dedication to quality and flavor.</p>
+        <a href="#menu" class="btn-primary">Discover Our Menu</a>
+      </div>
+      <div class="about-images" data-reveal>
+        <div class="about-img-main">
+          <div class="about-img-placeholder" style="background: linear-gradient(135deg, #c9a84c, #8b6914);"></div>
+        </div>
+        <div class="about-img-secondary">
+          <div class="about-img-placeholder small" style="background: linear-gradient(135deg, #d4b65a, #a07d2a);"></div>
+        </div>
+        <div class="about-img-tertiary">
+          <div class="about-img-placeholder small" style="background: linear-gradient(135deg, #bf9c3e, #7a5f14);"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu section" id="menu">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <span class="section-subtitle">Our Menu</span>
+      <h2 class="section-title">Crafted to <span class="highlight">Inspire</span></h2>
+    </div>
+    <div class="menu-tabs" data-reveal>
+      <button class="menu-tab active" data-menu="appetizers">Appetizers</button>
+      <button class="menu-tab" data-menu="mains">Main Dishes</button>
+      <button class="menu-tab" data-menu="desserts">Desserts</button>
+    </div>
+    <div class="menu-content active" id="menu-appetizers" data-reveal>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Stuffed Mushrooms</h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$25</span>
+          </div>
+          <p>Panko bread crumbs, pine nuts, parsley, sun-dried tomatoes, and three-cheese blend</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Jalapeño Poppers <span class="menu-badge">New</span></h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$29</span>
+          </div>
+          <p>Greek yogurt filling with crispy panko crust, served with chipotle dipping sauce</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Caprese Skewers</h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$45</span>
+          </div>
+          <p>Drizzled with aged balsamic reduction, fresh basil, and burrata cheese</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Greek Salad <span class="menu-badge">New</span></h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$50</span>
+          </div>
+          <p>Tomatoes, cucumber, red onion, olives, bell peppers, and feta cheese</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Truffle Fries</h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$18</span>
+          </div>
+          <p>Hand-cut fries with truffle oil, parmesan, and fresh herbs</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Bruschetta Trio</h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$22</span>
+          </div>
+          <p>Classic tomato basil, roasted mushroom, and white bean & rosemary</p>
+        </div>
+      </div>
+    </div>
+    <div class="menu-content" id="menu-mains" data-reveal>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Roasted Salmon</h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$34</span>
+          </div>
+          <p>Herb-crusted Atlantic salmon with lemon butter sauce and seasonal vegetables</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Baked Eggplant <span class="menu-badge">New</span></h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$28</span>
+          </div>
+          <p>Layers of eggplant, ricotta, marinara, and melted mozzarella</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Steamed Crab Legs</h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$48</span>
+          </div>
+          <p>Alaskan king crab legs with drawn butter and lemon wedges</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Skirt Steak <span class="menu-badge">New</span></h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$42</span>
+          </div>
+          <p>Marinated grilled steak with chimichurri, roasted potatoes, and asparagus</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Truffle Risotto</h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$36</span>
+          </div>
+          <p>Arborio rice with wild mushrooms, truffle oil, and aged parmesan</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Lamb Chops</h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$52</span>
+          </div>
+          <p>New Zealand lamb rack with rosemary jus and garlic mashed potatoes</p>
+        </div>
+      </div>
+    </div>
+    <div class="menu-content" id="menu-desserts" data-reveal>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Chocolate Mousse</h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$16</span>
+          </div>
+          <p>Rich Belgian chocolate mousse with whipped cream and raspberry coulis</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Pavlova <span class="menu-badge">New</span></h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$18</span>
+          </div>
+          <p>Meringue base with fresh seasonal fruits and vanilla cream</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Apple Crumble</h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$15</span>
+          </div>
+          <p>Warm baked apples with oat crumble topping and vanilla ice cream</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Crème Brûlée <span class="menu-badge">New</span></h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$14</span>
+          </div>
+          <p>Classic vanilla custard with caramelized sugar top and fresh berries</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Tiramisu</h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$16</span>
+          </div>
+          <p>Espresso-soaked ladyfingers with mascarpone cream and cocoa dust</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Cheesecake</h3>
+            <span class="menu-dots"></span>
+            <span class="menu-price">$15</span>
+          </div>
+          <p>New York style cheesecake with sour cream topping and berry compote</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-btn" data-reveal>
+      <a href="#" class="btn-primary">View Full Menu</a>
+    </div>
+  </div>
+</section>
+
+<section class="specials section">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <span class="section-subtitle">Popular</span>
+      <h2 class="section-title">Chef's <span class="highlight">Specialties</span></h2>
+    </div>
+    <div class="specials-carousel" data-reveal>
+      <div class="specials-track" id="specialsTrack">
+        <div class="special-card">
+          <span class="special-category">Main Dish</span>
+          <div class="special-img" style="background: linear-gradient(135deg, #c9a84c22, #8b691444); border-radius: 50%; width: 180px; height: 180px; margin: 0 auto 1.5rem;"></div>
+          <h3>Greek Salad</h3>
+          <p>Fresh tomatoes, cucumber, olives, and feta with herb vinaigrette</p>
+          <span class="special-price">$39</span>
+        </div>
+        <div class="special-card">
+          <span class="special-category">Dessert</span>
+          <div class="special-img" style="background: linear-gradient(135deg, #d4b65a22, #a07d2a44); border-radius: 50%; width: 180px; height: 180px; margin: 0 auto 1.5rem;"></div>
+          <h3>Wagyu Steak</h3>
+          <p>Premium Japanese A5 wagyu with truffle butter and micro greens</p>
+          <span class="special-price">$95</span>
+        </div>
+        <div class="special-card">
+          <span class="special-category">Appetizer</span>
+          <div class="special-img" style="background: linear-gradient(135deg, #bf9c3e22, #7a5f1444); border-radius: 50%; width: 180px; height: 180px; margin: 0 auto 1.5rem;"></div>
+          <h3>Butternut Pumpkin</h3>
+          <p>Roasted pumpkin soup with sage oil, pumpkin seeds, and cream</p>
+          <span class="special-price">$18</span>
+        </div>
+        <div class="special-card">
+          <span class="special-category">Main Dish</span>
+          <div class="special-img" style="background: linear-gradient(135deg, #c9a84c22, #8b691444); border-radius: 50%; width: 180px; height: 180px; margin: 0 auto 1.5rem;"></div>
+          <h3>Opah Fish</h3>
+          <p>Pan-seared opah with citrus beurre blanc and grilled asparagus</p>
+          <span class="special-price">$44</span>
+        </div>
+        <div class="special-card">
+          <span class="special-category">Dessert</span>
+          <div class="special-img" style="background: linear-gradient(135deg, #d4b65a22, #a07d2a44); border-radius: 50%; width: 180px; height: 180px; margin: 0 auto 1.5rem;"></div>
+          <h3>Panna Cotta</h3>
+          <p>Vanilla bean panna cotta with strawberry gel and mint</p>
+          <span class="special-price">$14</span>
+        </div>
+        <div class="special-card">
+          <span class="special-category">Appetizer</span>
+          <div class="special-img" style="background: linear-gradient(135deg, #bf9c3e22, #7a5f1444); border-radius: 50%; width: 180px; height: 180px; margin: 0 auto 1.5rem;"></div>
+          <h3>Tuna Tartare</h3>
+          <p>Fresh ahi tuna with avocado, sesame, and wonton crisps</p>
+          <span class="special-price">$26</span>
+        </div>
+      </div>
+      <div class="specials-controls">
+        <button class="specials-btn prev" aria-label="Previous">&#10094;</button>
+        <button class="specials-btn next" aria-label="Next">&#10095;</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reservation section" id="reservation">
+  <div class="container">
+    <div class="reservation-grid">
+      <div class="reservation-form-col" data-reveal>
+        <div class="section-header">
+          <span class="section-subtitle">Online Reservation</span>
+          <h2 class="section-title">Book Your <span class="highlight">Table</span></h2>
+        </div>
+        <p class="reservation-info">Booking request: <a href="tel:+11234567890">+1 123 456 7890</a> or fill out the form below</p>
+        <form class="reservation-form" id="reservationForm">
+          <div class="form-row">
+            <input type="text" placeholder="Your Name" required>
+            <input type="tel" placeholder="Phone Number" required>
+          </div>
+          <div class="form-row">
+            <select required>
+              <option value="">1 Person</option>
+              <option value="">2 Persons</option>
+              <option value="">3 Persons</option>
+              <option value="">4 Persons</option>
+              <option value="">5 Persons</option>
+              <option value="">6 Persons</option>
+            </select>
+            <input type="date" required>
+            <select required>
+              <option value="">08:00 AM</option>
+              <option value="">09:00 AM</option>
+              <option value="">10:00 AM</option>
+              <option value="">11:00 AM</option>
+              <option value="">12:00 PM</option>
+              <option value="">01:00 PM</option>
+              <option value="">02:00 PM</option>
+              <option value="">03:00 PM</option>
+              <option value="">04:00 PM</option>
+              <option value="">05:00 PM</option>
+              <option value="">06:00 PM</option>
+              <option value="">07:00 PM</option>
+              <option value="">08:00 PM</option>
+              <option value="">09:00 PM</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <textarea placeholder="Special Requests (optional)" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Confirm Reservation</button>
+        </form>
+      </div>
+      <div class="reservation-image-col" data-reveal>
+        <div class="reservation-image-wrap">
+          <div class="reservation-img" style="background: linear-gradient(135deg, #c9a84c, #5a4410); min-height: 400px; border-radius: 12px;"></div>
+          <div class="reservation-play-btn">
+            <span class="play-icon">&#9654;</span>
+          </div>
+          <div class="reservation-info-box">
+            <h5>Visit Us</h5>
+            <p>123 Gourmet Street, New York, NY 10001</p>
+            <p><strong>Lunch:</strong> 10:00 AM – 3:30 PM</p>
+            <p><strong>Dinner:</strong> 8:00 PM – 10:30 PM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chef section" id="chef">
+  <div class="container">
+    <div class="chef-grid">
+      <div class="chef-info" data-reveal>
+        <div class="section-header">
+          <span class="section-subtitle">Meet the Chef</span>
+          <h2 class="section-title">Master Chef <span class="highlight">Lorenzo</span></h2>
+        </div>
+        <p>With over two decades of culinary mastery, Chef Lorenzo brings an unwavering commitment to excellence. Trained in the finest kitchens of Europe, he artfully combines classical techniques with modern innovation to create unforgettable dining experiences.</p>
+        <a href="#" class="btn-primary">Meet Our Team</a>
+      </div>
+      <div class="chef-images" data-reveal>
+        <div class="chef-img-main" style="background: linear-gradient(135deg, #c9a84c33, #8b691444); border-radius: 16px; min-height: 300px;"></div>
+        <div class="chef-img-secondary" style="background: linear-gradient(135deg, #d4b65a33, #a07d2a44); border-radius: 16px; min-height: 200px;"></div>
+        <div class="chef-img-tertiary" style="background: linear-gradient(135deg, #bf9c3e33, #7a5f1444); border-radius: 16px; min-height: 180px;"></div>
+        <div class="chef-stamp">&#127860;</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials section" id="testimonials">
+  <div class="testimonials-bg"></div>
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <span class="section-subtitle">Reviews</span>
+      <h2 class="section-title">What Our <span class="highlight">Guests</span> Say</h2>
+    </div>
+    <div class="testimonials-grid" data-reveal>
+      <div class="testimonials-stats">
+        <span class="stat-number">25K+</span>
+        <span class="stat-label">Happy Customers</span>
+      </div>
+      <div class="testimonials-carousel">
+        <div class="testimonial-card active">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"An unforgettable dining experience! Every dish was a masterpiece, and the ambiance was simply perfect. From the first bite to the last, every moment was pure culinary bliss."</p>
+          <div class="testimonial-author">
+            <span class="testimonial-avatar" style="background: #c9a84c;">S</span>
+            <div>
+              <strong>Sarah Johnson</strong>
+              <span>Regular Guest</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The attention to detail is extraordinary. Each plate arrives like a work of art, and the flavors are perfectly balanced. This is hands down the best restaurant in the city."</p>
+          <div class="testimonial-author">
+            <span class="testimonial-avatar" style="background: #d4b65a;">M</span>
+            <div>
+              <strong>Michael Chen</strong>
+              <span>Food Critic</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"We celebrated our anniversary here and it was magical. The staff anticipated our every need, the wine pairing was impeccable, and the dessert course was divine."</p>
+          <div class="testimonial-author">
+            <span class="testimonial-avatar" style="background: #bf9c3e;">E</span>
+            <div>
+              <strong>Emily & David</strong>
+              <span>Anniversary Dinner</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <span class="section-subtitle">Contact</span>
+      <h2 class="section-title">Get in <span class="highlight">Touch</span></h2>
+    </div>
+    <div class="contact-grid" data-reveal>
+      <div class="contact-info">
+        <div class="contact-item">
+          <span class="contact-icon">&#128222;</span>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:+11234567890">+1 123 456 7890</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">&#9993;</span>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:info@savoria.com">info@savoria.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">&#128205;</span>
+          <div>
+            <h4>Location</h4>
+            <p>123 Gourmet Street, New York, NY 10001</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">&#128338;</span>
+          <div>
+            <h4>Hours</h4>
+            <p>Daily: 8:00 AM – 10:00 PM</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-row">
+          <input type="text" placeholder="Subject">
+        </div>
+        <div class="form-row">
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Savoria</h3>
+        <p>Where culinary artistry meets elegance. Experience fine dining at its finest with our carefully crafted menu and warm hospitality.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#reservation">Reservation</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <h4>Opening Hours</h4>
+        <ul>
+          <li><span>Monday – Friday</span><span>8:00 AM – 10:00 PM</span></li>
+          <li><span>Saturday</span><span>9:00 AM – 11:00 PM</span></li>
+          <li><span>Sunday</span><span>9:00 AM – 9:00 PM</span></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Subscribe for exclusive offers and updates</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your Email" required>
+          <button type="submit">&#10140;</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Savoria. All rights reserved. Designed with passion.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/11234567890" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <span class="whatsapp-icon">
+    <svg viewBox="0 0 32 32" fill="white">
+      <path d="M16.004 0h-.008C7.172 0 0 7.172 0 16c0 3.156.92 6.104 2.504 8.592L.876 31.328l6.828-1.572C10.088 31.252 12.936 32 16 32c8.828 0 16-7.172 16-16S24.828 0 16.004 0zM25 22.628c-.376 1.056-2.156 2.028-3.436 2.18-.912.108-2.18.164-3.556-.384-1.688-.672-3.008-2.104-4.568-3.592-1.888-1.796-3.524-3.884-4.316-5.664-.492-1.108-.372-2.36.088-3.056.364-.56.936-.924 1.476-1.12.608-.228 1.068-.064 1.368.016.316.084.5.416.6.748.212.696.668 1.952.712 2.072.088.304.1.664-.028.98-.12.304-.352.46-.472.588l-.48.472c.176.568.672 1.32 1.26 1.94.88.924 2.048 2.004 3.28 2.572.84.388 1.236.464 1.536.376.268-.08.524-.3.656-.584.164-.356.7-1.16.86-1.404.164-.244.308-.28.568-.152.256.124 1.096.588 1.284.696.192.108.32.164.376.3l.028.148c-.008.124-.072.568-.272 1.22-.26.846-1.12 1.488-1.676 1.776-.26.136-.852.368-2.196.248-.772-.068-1.568-.34-2.288-.728.684 1.02 1.62 1.88 2.728 2.46 1.048.548 2 .84 3.072.64 1.032-.192 1.896-.672 2.384-1.26.488-.592.8-1.264.892-1.68.132-.56.104-1.024.08-1.336-.02-.272-.116-.38-.28-.416l-1.068-.308c-.332-.096-.472-.156-.588-.244-.14-.108-.188-.264-.172-.436.016-.164.072-.34.116-.484.04-.128.176-.572.216-.708z"/>
+    </svg>
+  </span>
+</a>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">&#10148;</button>
+
+<script src="script.js"></script>
+</body>
+</html>
